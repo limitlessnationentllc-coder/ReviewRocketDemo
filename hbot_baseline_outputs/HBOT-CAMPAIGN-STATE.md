@@ -24,3 +24,4 @@
 - Creatives zip received (38 images). No terms document included.
 - Open: obtain OxyNova commission %, cookie, payout, restrictions in writing. Review remaining 36 creatives for claims.
 - Decision log: no edits made to any live site.
+- 2026-12-05: Creatives reviewed (35 of 38, logos not opened). See CREATIVES-REVIEW.md. Open: OxyNova to answer oxygen compatibility vs "not intended for enriched oxygen" label, and substantiate "only" claims.
