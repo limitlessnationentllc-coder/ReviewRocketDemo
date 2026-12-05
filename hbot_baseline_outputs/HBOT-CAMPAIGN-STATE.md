@@ -25,3 +25,6 @@
 - Open: obtain OxyNova commission %, cookie, payout, restrictions in writing. Review remaining 36 creatives for claims.
 - Decision log: no edits made to any live site.
 - 2026-12-05: Creatives reviewed (35 of 38, logos not opened). See CREATIVES-REVIEW.md. Open: OxyNova to answer oxygen compatibility vs "not intended for enriched oxygen" label, and substantiate "only" claims.
+- 2026-12-05 facts from user: current OxyNova commission is 3% (Source claim, user, no agreement seen). User drafted an email asking for 5-8%. Email platform is Sendiio (per wiring prompt, Source claim). Site is static HTML served by hbot-router.php (Source claim). Creative IDs: Serie 5 = 41, Serie 7 = 11, Serie 8 = 17, Serie 9 = 25 (Source claim).
+- Wiring prompt (HBOT-CC-PROMPT-OXYNOVA-WIRING v1.1) not executed here: targets C:\Users\limit\Claude Code\hbot-pages\, which is not in this container. Run it on your Windows machine.
+- Open: Serie 5 shown as 1.4 ATA and others 1.3 ATA in the prompt. Verify each against FDA 510(k) records. All four rows say "Lifetime" warranty, unsubstantiated.
