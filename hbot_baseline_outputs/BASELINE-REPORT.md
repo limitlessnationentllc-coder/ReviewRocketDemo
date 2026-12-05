@@ -51,3 +51,14 @@ Confidence is low because A, B, D, E, F were not verified. Provisional position:
 - Acquisition: organic search on "best home hyperbaric chamber" via the buyer's guide, because the asset already exists at about 5,500 words with disclosure and compliance framing. Paid Microsoft Ads should wait until the affiliate agreement confirms paid search and brand bidding are allowed (unknown).
 - Funnel: guide page to quiz to email opt-in to 7-email sequence, then affiliate click. Keep one platform. Do not pick Sendiio or MailerLite until B is verified.
 - Reconsider after D: if commission per sale is low or cookie is short, this choice changes.
+
+## Addendum 2026-12-05: OxyNova materials received from you
+- VERIFIED (from your message): the affiliate partner is OxyNova. Link format: https://oxynova.com/ref/77/?creative=41 (affiliate ID 77, creative 41, anchor "SERIE 5"). Source: your message, not tested live (network blocked).
+- VERIFIED: the zip holds 38 files, all images: 3 logos, Serie 5, 7, 8 and 9 product shots, 10 "TOP-10" graphics, and a "Lifetime Warranty" graphic. No agreement, rate card, or terms document is in the zip. Items D (commission %, $ per sale, cookie, payout, restrictions) remain UNVERIFIED.
+- Image slots: these files can fill the missing images in post 2381 (VERIFIED: post has 0 images).
+- COMPLIANCE FLAGS on the creatives (VERIFIED by viewing 2 of 38 files, the other 36 not reviewed):
+  - LifeTime-on-the-Market.jpg: "The only chamber lifetime warranty on the market". Superlative claim, Source claim from OxyNova. Needs substantiation or do not reuse as stated.
+  - TOP-10-1.jpg: "#1 The Most Durable Soft Hyperbaric Chamber Ever Engineered". Superlative claim, Source claim, no evidence given.
+  - Chamber label in the photos reads 1.3 ATA and "not intended for use with enriched oxygen" (small print, partly legible). Confirm against the FDA 510(k) record before quoting specs.
+  - Do not paste these graphics as-is into an editorially independent buyer's guide. Superlatives from the vendor read as endorsements and need the disclosure nearby.
+- Open: the paid-search and brand-bidding terms. Using OxyNova creatives in Microsoft Ads may be restricted. UNVERIFIED.

@@ -18,3 +18,9 @@
 
 ## Decision log
 - 2026-12-04: Baseline run partial. Only H and part of G, C verified. No builds or edits made. Nothing in hbothq.com, CyberWins, or any ad or email account was changed.
+
+## Update 2026-12-05
+- Affiliate partner: OxyNova. Link format https://oxynova.com/ref/77/?creative=41 (from user, not tested).
+- Creatives zip received (38 images). No terms document included.
+- Open: obtain OxyNova commission %, cookie, payout, restrictions in writing. Review remaining 36 creatives for claims.
+- Decision log: no edits made to any live site.
