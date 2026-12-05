@@ -22,17 +22,17 @@ Note: "Longevity" in TOP-10-6 refers to product life. In a health context it rea
 ## B. Safety inconsistency to resolve before using any of these
 - Chamber labels in the product photos (Serie 5, 7, 8, legible in the lifetime graphic) read: 1.3 ATA working pressure, 1.4 ATA test pressure, "Not intended for use with enriched oxygen". The Serie 7 close-up reads "Do not inflate with O2".
 - TOP-10-6 claims "100% oxygen compatible materials".
-- Photos TOP-10-4 and Serie8-Inside-03 show a person inside the chamber wearing a nasal cannula.
-- These three do not agree. A reader could infer oxygen supplementation is supported. Ask OxyNova which statement is correct per model, and match your buyer's guide to the FDA 510(k) cleared intended use. Do not use the cannula photos until answered.
+- Photos TOP-10-4 and Serie8-Inside-02 show a person inside the chamber wearing a nasal cannula.
+- These three do not agree. A reader could infer oxygen supplementation is supported. Ask OxyNova which statement is correct per model, and match your buyer's guide to the FDA 510(k) cleared intended use. Do not use the cannula photos until answered. Note: the Serie 5 label appears to read 1.4 ATA while Serie 7 and 8 read 1.3 ATA. The Serie 9 label was not legible.
 
 ## C. Photos with people
-- Children: Serie8-Inside-01 (adult and child reading inside chamber), Serie9-Inside-01 (adult and child, fisheye). These imply pediatric home use. Do not use in an FDA-framed guide. Pediatric use needs physician supervision.
-- Third-party brand marks on shirts: Serie-5-02 (shirt text appears to read "WOWHYP...") and Serie8-Inside-02 (shirt logo, partly legible). Another company's branding appears in OxyNova material. Avoid.
+- Children: Serie8-Inside-01 (adult and child reading inside chamber) and Serie8-Inside-03 (same pair through the porthole). These imply pediatric home use. Do not use in an FDA-framed guide. Pediatric use needs physician supervision.
+- Third-party brand marks on shirts: Serie-5-01 (shirt text appears to read "WOWHYP...") and inside-Serie5-01 (shirt logo, partly legible). Another company's branding appears in OxyNova material. Avoid.
 - Model and photo release status unknown for all people shown. Confirm usage rights with OxyNova in writing.
-- Serie-5-01 and similar show a gym setting with another chamber in the background. Low risk.
+- Serie-5-01 shows a gym with another chamber in the background, plus the WOWHYP shirt noted above.
 
 ## D. Safe candidates (product-only, no claims, no people)
-Serie-5-04, Serie-7-01, Serie-07-BluePrint-01, Serie8-03, serie8-01 and serie8-02, Serie9-01, Serie9-02, Serie9-03, Serie-5-Close-Up-01 (pressure gauge), Serie8-04 and Serie8-05. Use with the affiliate disclosure adjacent. Gauge close-up shows psi, mbar and FSW scales, fine as a spec photo.
+Serie-5-04, Serie-7-01, Serie-07-BluePrint-01, serie8-01, serie8-02, Serie9-01, Serie9-02, Serie9-03, Serie9-Inside-01 (empty interior), Serie-5-Close-Up-01 (pressure gauge). Photos with a person but no flagged issue (check release status first): Serie-5-02, Serie-7-02, Serie-7-03, Serie8-03, Serie8-05. Use with the affiliate disclosure adjacent. Gauge close-up shows psi, mbar and FSW scales, fine as a spec photo.
 
 ## E. Other notes
 - Every graphic carries www.Oxynova.com and 1-800-481-0481. Visitors may call or go direct and skip your link. Affects attribution (UNVERIFIED how the program credits this). Prefer clean product photos or crop out the contact line.
@@ -41,3 +41,6 @@ Serie-5-04, Serie-7-01, Serie-07-BluePrint-01, Serie8-03, serie8-01 and serie8-0
 
 ## F. Recommendation
 Use section D photos only. Skip section A graphics until OxyNova supplies written substantiation. Skip section C photos. Resolve section B in writing first.
+
+## Correction 2026-12-05
+An earlier version misattributed three filenames (children, cannula, shirt brands) because contact-sheet order was misread. Fixed above.
